@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fffaf5">
+  <title>Basira 3D — Clickers personnalisés imprimés en 3D</title>
+  <meta name="description" content="Votre prénom en clicker : un petit animal et 1 à 10 lettres montées sur de vrais boutons. Imprimé en 3D en Algérie. Livraison 58 wilayas, paiement à la réception.">
+  <meta property="og:title" content="Basira 3D — Votre prénom qui clique">
+  <meta property="og:description" content="Clickers personnalisés imprimés en 3D. À partir de 800 DA. Livraison en Algérie, paiement à la réception.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600..800&family=Cairo:wght@400..900&family=Nunito:wght@400..800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600..800&family=Cairo:wght@400..900&family=Nunito:wght@400..800&display=swap"></noscript>
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Basira 3D">
+      <span class="brand-key" aria-hidden="true">B</span>
+      <span class="brand-name">BASIRA 3D</span>
+    </a>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Langue">
+        <button class="lang-btn is-on" type="button" data-lang="fr">FR</button>
+        <button class="lang-btn" type="button" data-lang="ar">عربية</button>
+      </div>
+      <a class="btn btn-rose btn-sm" href="#commander" data-i="order">Commander</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <span class="blob blob-1" aria-hidden="true"></span>
+    <span class="blob blob-2" aria-hidden="true"></span>
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow" data-i="eyebrow">Imprimé en 3D · fait en Algérie</p>
+        <h1 data-i="heroTitle">Votre prénom en clicker. Chaque lettre fait clic.</h1>
+        <p class="lead" data-i="heroLead">Un petit animal et jusqu'à 10 lettres montées sur de vrais boutons. On appuie, ça clique — et on ne peut plus s'arrêter.</p>
+
+        <div class="price-row">
+          <span class="price-sticker st-rose"><b data-i="p0">800 DA</b><i data-i="animalOnly">l'animal seul</i></span>
+          <span class="price-sticker st-yellow"><b data-i="p3">1 350 DA</b><i data-i="threeLetters">3 lettres + animal</i></span>
+          <span class="price-sticker st-blue"><b data-i="p6">1 800 DA</b><i data-i="sixLetters">6 lettres + animal</i></span>
+        </div>
+        <p class="price-more" data-i="priceMore">1 lettre 1 000 · 2 lettres 1 200 · 4 lettres 1 500 · 5 lettres 1 650 · jusqu'à 10 lettres 2 400 DA</p>
+        <p class="price-liv" data-i="deliveryFrom">🚚 Livraison au bureau à partir de 400 DA</p>
+
+        <div class="hero-cta">
+          <a class="btn btn-rose btn-lg" href="#commander" data-i="makeMine">Je crée le mien</a>
+        </div>
+
+        <ul class="trust">
+          <li data-i="trust1">Livraison dans les 58 wilayas</li>
+          <li data-i="trust2">Paiement à la réception</li>
+          <li data-i="trust3">9 couleurs, alternées avec le blanc</li>
+        </ul>
+      </div>
+
+      <div class="hero-demo">
+        <span class="demo-badge" data-i="demoBadge">Touchez les touches !</span>
+        <div class="preview-stage" id="heroPreview" aria-label="Exemple de clicker"></div>
+        <p class="hero-demo-note" data-i="heroHint">Un exemple — personnalisez le vôtre ci-dessous.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMANDE -->
+  <section id="commander" class="section band band-yellow">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow" data-i="stepIntro">À vous de jouer</p>
+        <h2 data-i="builderTitle">Créez votre clicker</h2>
+        <p class="section-sub" data-i="builderSub">Choisissez l'animal, écrivez votre prénom, puis sélectionnez votre couleur.</p>
+      </div>
+
+      <form id="orderForm" class="order-card reveal" novalidate>
+
+        <div class="field-group">
+          <p class="step"><span class="step-n">1</span><span data-i="yourClicker">Votre clicker</span></p>
+          <div class="builder-grid">
+
+            <div class="builder-controls">
+              <div class="field">
+                <span class="field-label" id="animalLabel" data-i="animal">Petit animal</span>
+                <div class="animal-grid" id="animalGrid" role="radiogroup" aria-labelledby="animalLabel"></div>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="letters" data-i="nameLetters">Prénom ou lettres (1 à 10)</label>
+                <div class="input-count">
+                  <input id="letters" name="letters" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="AMINE" dir="auto" aria-describedby="lettersHelp">
+                  <output id="lettersCount" class="count-pill">0/10</output>
+                </div>
+                <small class="field-help" id="lettersHelp" data-i="lettersHelp">Laissez vide pour commander l'animal seul.</small>
+                <small class="field-error" id="err-letters" hidden></small>
+              </div>
+
+              <div class="field">
+                <span class="field-label"><span data-i="mainColor">Couleur principale</span> · <output id="colorName" class="color-name">Rose</output></span>
+                <div class="swatches" id="swatches" role="radiogroup" aria-label="Couleur principale"></div>
+              </div>
+
+              <div class="field">
+                <span class="field-label" data-i="quantity">Quantité</span>
+                <div class="quantity">
+                  <button type="button" id="qtyMinus" aria-label="Diminuer">−</button>
+                  <output id="qty" aria-live="polite">1</output>
+                  <button type="button" id="qtyPlus" aria-label="Augmenter">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="live-preview">
+              <p class="preview-caption" data-i="livePreview">Aperçu de votre création</p>
+              <div class="preview-stage" id="livePreview"></div>
+              <p class="preview-tip" data-i="previewTip">Touchez une touche pour l'essayer.</p>
+              <div class="price-summary">
+                <div><span data-i="productPrice">Prix du clicker</span><small id="priceDetail">Animal seul</small></div>
+                <strong id="productTotal">800 DA</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <p class="step"><span class="step-n">2</span><span data-i="yourDetails">Vos coordonnées</span></p>
+          <div class="fields">
+            <div class="field">
+              <label class="field-label" for="customerName" data-i="fullName">Nom et prénom</label>
+              <input id="customerName" name="customerName" autocomplete="name" placeholder="Amina Belkacem" data-i-ph="namePh" required>
+              <small class="field-error" id="err-customerName" hidden></small>
+            </div>
+            <div class="field">
+              <label class="field-label" for="phone" data-i="phone">Numéro de téléphone</label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0550 00 00 00" dir="ltr" required>
+              <small class="field-error" id="err-phone" hidden></small>
+            </div>
+            <div class="field">
+              <label class="field-label" for="wilaya" data-i="wilaya">Wilaya</label>
+              <select id="wilaya" name="wilaya" autocomplete="address-level1" required></select>
+              <small class="field-error" id="err-wilaya" hidden></small>
+            </div>
+            <div class="field">
+              <label class="field-label" for="commune" data-i="commune">Commune</label>
+              <input id="commune" name="commune" autocomplete="address-level2" placeholder="Bab Ezzouar" data-i-ph="communePh" required>
+              <small class="field-error" id="err-commune" hidden></small>
+            </div>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <p class="step"><span class="step-n">3</span><span data-i="deliveryMode">Mode de livraison</span></p>
+          <div class="choice-grid">
+            <label class="choice"><input type="radio" name="delivery" value="bureau" checked>
+              <span class="choice-body"><span class="choice-ico" aria-hidden="true">🏢</span><b data-i="office">Au bureau</b><small data-i="officePrice">À partir de 400 DA</small></span></label>
+            <label class="choice"><input type="radio" name="delivery" value="domicile">
+              <span class="choice-body"><span class="choice-ico" aria-hidden="true">🏠</span><b data-i="home">À domicile</b><small data-i="homePrice">Tarif confirmé avec vous</small></span></label>
+          </div>
+          <p class="shipping-note" data-i="shippingNote">Les frais exacts dépendent de la wilaya et seront confirmés avant expédition. Le montant affiché est une estimation minimale.</p>
+        </div>
+
+        <div class="hp" aria-hidden="true"><label>Site web <input id="website" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+        <div class="total-bar">
+          <div><span class="total-label" data-i="payAtDelivery">À payer à la réception</span><span class="total-note" id="shippingSummary"></span></div>
+          <span class="total-amount" id="grandTotal">À confirmer</span>
+        </div>
+
+        <p class="form-error" id="formError" role="alert" hidden></p>
+        <button class="btn btn-rose btn-block" type="submit" id="submitBtn" data-i="sendOrder">Envoyer ma commande</button>
+        <p class="hint center" data-i="orderHint">On vous appelle pour confirmer. Paiement à la réception.</p>
+      </form>
+
+      <div class="order-done" id="orderDone" role="status" hidden>
+        <p class="done-ico" aria-hidden="true">🎉</p>
+        <h3 data-i="doneTitle">Commande enregistrée</h3>
+        <p><span data-i="doneRef">Votre numéro de commande :</span> <strong id="doneRefNum"></strong></p>
+        <p data-i="doneText">On vous appelle sur le numéro que vous avez laissé pour confirmer.</p>
+        <button class="btn btn-clair" type="button" id="newOrder" data-i="doneAgain">Passer une autre commande</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LES NEUF ANIMAUX -->
+  <section class="section band band-blue" id="animaux">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 data-i="colorsTitle">9 couleurs, 9 petits animaux</h2>
+        <p class="section-sub" data-i="colorsSub">Touchez-en un pour le choisir et le personnaliser.</p>
+      </div>
+      <ul class="mascot-grid" id="mascots"></ul>
+    </div>
+  </section>
+
+  <!-- COMMENT ÇA MARCHE -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center reveal"><h2 data-i="howTitle">Comment ça marche</h2></div>
+      <ul class="reassure">
+        <li class="reveal"><span class="step-n" aria-hidden="true">1</span><p><b data-i="how1">Personnalisez</b><small data-i="how1d">Choisissez votre animal, vos lettres et votre couleur.</small></p></li>
+        <li class="reveal"><span class="step-n" aria-hidden="true">2</span><p><b data-i="how2">Commandez</b><small data-i="how2d">Indiquez vos coordonnées et votre adresse de livraison.</small></p></li>
+        <li class="reveal"><span class="step-n" aria-hidden="true">3</span><p><b data-i="how3">Recevez</b><small data-i="how3d">Nous vous contactons pour confirmer, puis nous imprimons et livrons votre clicker.</small></p></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-brand">BASIRA 3D</p>
+    <p data-i="footerText">Clickers personnalisés imprimés en 3D en Algérie · Livraison nationale · Paiement à la réception.</p>
+    <p><a id="instagramLink" href="#" target="_blank" rel="noopener">Instagram Basira 3D</a></p>
+    <p class="footer-small">© <span id="year"></span> Basira 3D</p>
+  </div>
+</footer>
+
+<a class="sticky-cta" id="stickyCta" href="#commander" data-i="makeMine">Je crée le mien</a>
+<script src="assets/app.js"></script>
+</body>
+</html>

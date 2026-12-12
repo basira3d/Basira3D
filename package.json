@@ -1,0 +1,9 @@
+{
+  "name": "basira3d-site",
+  "private": true,
+  "type": "module",
+  "description": "Basira 3D static site + Netlify Function that emails each order",
+  "dependencies": {
+    "nodemailer": "^10.6.6"
+  }
+}
